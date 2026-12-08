@@ -1,0 +1,13 @@
+node_modules/
+out/
+build/
+.remotion/
+*.mp4
+*.mov
+*.wav
+.DS_Store
+Thumbs.db
+.env
+.env.*
+__pycache__/
+*.pyc
