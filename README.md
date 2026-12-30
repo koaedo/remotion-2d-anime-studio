@@ -97,4 +97,4 @@ python scripts/generate_ep02_audio.py
 The source code in this repository is released under the **MIT License** — see [LICENSE](./LICENSE).  
 > **Note**: This project uses [Remotion](https://www.remotion.dev/), which is free for individuals and small teams (up to 3 employees) and requires a [Remotion Company License](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md) for larger commercial entities.
 
-Built by **[Kodofox](https://github.com/koaedo)**.
+Built by **[Kodofox](https://kodofox.is-a.dev)** · [GitHub](https://github.com/koaedo).

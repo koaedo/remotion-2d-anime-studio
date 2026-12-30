@@ -97,4 +97,4 @@ python scripts/generate_ep02_audio.py
 본 저장소의 소스 코드는 **MIT License**로 공개됩니다 ([LICENSE](./LICENSE) 참고).  
 > **참고**: 이 프로젝트는 [Remotion](https://www.remotion.dev/)을 사용합니다. Remotion은 개인 및 3인 이하 소규모 팀에서는 무료로 사용할 수 있으며, 그 이상 규모의 영리 기업은 별도의 [Remotion 기업 라이선스](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)가 필요합니다.
 
-제작: **[Kodofox (코도폭스)](https://github.com/koaedo)**
+제작: **[Kodofox (코도폭스)](https://kodofox.is-a.dev)** · [GitHub](https://github.com/koaedo)
